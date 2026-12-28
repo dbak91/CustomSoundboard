@@ -11,8 +11,8 @@
 
     <ApplicationTitle>Custom Soundboard</ApplicationTitle>
     <ApplicationId>uk.co.dbak91.customsoundboard</ApplicationId>
-    <ApplicationDisplayVersion>1.4.1</ApplicationDisplayVersion>
-    <ApplicationVersion>6</ApplicationVersion>
+    <ApplicationDisplayVersion>1.4.2</ApplicationDisplayVersion>
+    <ApplicationVersion>7</ApplicationVersion>
 
     <SupportedOSPlatformVersion>21.0</SupportedOSPlatformVersion>
   </PropertyGroup>
